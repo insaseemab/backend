@@ -34,7 +34,7 @@ app.post('/save_users', (req, res) => {
             res.json(result);
         }
         res.json({
-            message: "Data stored successfully",
+            message: "Data is stored successfully",
         });
     });
 });
